@@ -1,7 +1,10 @@
-const myCity = {
-    city: 'My city',
-    greeting() {
-      console.log('Greetings!');
-    }
+const post = {
+    title: 'My post',
+    likes: 5
   };
-  myCity.greeting();
+  
+  const postString = JSON.stringify(post);
+  console.log(postString);
+  
+  const parsedPost = JSON.parse(postString);
+  console.log(parsedPost.title);
