@@ -1,5 +1,6 @@
-const multiply = (value, multiplier = 1) => {
-  value * multiplier;
+try {
+    throw new Error("Something went wrong");
+} catch (error) {
+    console.error(error.message);
 }
-
-console.log(multiply(3))
+console.log("Code continues");
