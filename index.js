@@ -1,4 +1,5 @@
-function multiply(value, multiplier = 1) {
-    return value * multiplier;
+const multiply = (value, multiplier = 1) => {
+  value * multiplier;
 }
-console.log(multiply(5));
+
+console.log(multiply(3))
